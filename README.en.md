@@ -9,7 +9,7 @@
 
 <p align="center"><strong>Red in. Are you on the black?</strong></p>
 
-BAULK is a first-person snooker sim. Use your mouse to aim, set the tip position and deliver the cue. Practise a tricky pot or play a match with friends.
+BAULK is a first-person snooker sim. Practise cue ball control, recreate classic shots or play a match with friends.
 
 **The menus are in Chinese.** Look for the Chinese labels in this guide. The referee calls the scores in English.
 
@@ -172,12 +172,13 @@ Everyone needs the **full version of 0.20.0** and a connection to the same trust
 
 [Download for Windows x64](https://github.com/Panlinery/BAULK/releases/download/v0.20.0/Baulk-Net-0.20.0-EOS-x64.zip) · 0.20.0
 
-793 MB · [Release notes and checksum](https://github.com/Panlinery/BAULK/releases/tag/v0.20.0)
+793 MiB · [Notes and checksum](https://github.com/Panlinery/BAULK/releases/tag/v0.20.0)
 
 Extract the whole ZIP to a folder you can write to. Run `BAULK/BAULK.exe`. There’s no installer and you don’t need a GitHub account. Keep both DLLs and the `referee_voice` folder alongside the executable.
 
 - **Before updating**, quit the game and back up `BAULK/profile/`. Extract the new version, then copy your profile across.
 - **For help**, press <kbd>F1</kbd> to see the controls or <kbd>F2</kbd> on the main menu for release notes. The illustrated offline guides are in `BAULK/Support/`.
+- **Report a bug** in [GitHub Issues](https://github.com/Panlinery/BAULK/issues). Include the game version, steps to reproduce the problem and what happened. Keep IP addresses, room invitations and saves private.
 
 ---
 

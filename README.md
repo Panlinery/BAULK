@@ -9,13 +9,13 @@
 
 <p align="center"><strong>红球进了。下一杆，黑球好打吗？</strong></p>
 
-<p align="center">第一人称斯诺克模拟游戏。用鼠标控制厚薄、击点和力度，独自练球，或约上好友两桌同开。</p>
+<p align="center">第一人称斯诺克模拟。练走位、复刻经典球，或约好友打比赛。</p>
 
 <p align="center"><a href="#第一杆">出杆</a>&ensp;<a href="#白球走位">走位</a>&ensp;<a href="#练球路线">练习</a>&ensp;<a href="#名场面复刻">复刻</a>&ensp;<a href="#约球开赛">约球</a>&ensp;<a href="#安装与存档">安装</a></p>
 
 ![私人训练室实机画面，从开球区沿球杆看向红球堆](screenshots/break-off.png)
 
-<p align="center">按 <kbd>F6</kbd> 切换私人训练室与克鲁斯堡决赛场地。</p>
+<p align="center">按 <kbd>F6</kbd> 切换训练室与克鲁斯堡。</p>
 
 ## 第一杆
 
@@ -164,12 +164,13 @@
 
 [下载 Windows 64 位完整版](https://github.com/Panlinery/BAULK/releases/download/v0.20.0/Baulk-Net-0.20.0-EOS-x64.zip) · 0.20.0
 
-约 793 MB · [版本说明与校验值](https://github.com/Panlinery/BAULK/releases/tag/v0.20.0)
+约 793 MiB · [版本说明与校验值](https://github.com/Panlinery/BAULK/releases/tag/v0.20.0)
 
 完整解压到可写目录，双击 `BAULK/BAULK.exe`。无需安装或登录 GitHub。请保留程序旁的两个 DLL 和 `referee_voice` 文件夹。
 
 - **更新前**　退出游戏并备份 `BAULK/profile/`，解压新版后再迁移自己的存档。
 - **找帮助**　按 <kbd>F1</kbd> 查操作，主页按 <kbd>F2</kbd> 看更新公告。离线图文指南在 `BAULK/Support/`。
+- **反馈问题**　在 [GitHub Issues](https://github.com/Panlinery/BAULK/issues) 写明游戏版本、复现步骤和实际结果。请勿公开 IP、房间邀请或存档。
 
 ---
 
